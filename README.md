@@ -2,14 +2,8 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/thanhvu261090/makefun-u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/thanhvu261090/makefun-u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 
-# Your Fridge Writes Your Dating Profile
+# Commit Harder Than His Leftovers
 
-One funny line: the dating profile a fridge would write about its owner, based on what is inside it. `main.py` (stdlib only) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` and prints it.
+A one-line dating profile written by a fridge that has seen too much: three mustards, one mystery container from March, and spinach with more emotional availability than its owner.
 
-## Run it
-
-```sh
-python3 main.py
-```
-
-The entry is 185 characters, inside the 1–200 character gate.
+Running `main.py` writes the entry to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (default `/output`) and prints it. The entry is 185 characters on one line, inside the 1–200 character gate.
